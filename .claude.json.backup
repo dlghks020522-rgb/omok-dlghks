@@ -1,0 +1,50 @@
+{
+  "numStartups": 1,
+  "installMethod": "unknown",
+  "autoUpdates": true,
+  "customApiKeyResponses": {
+    "approved": [
+      "YcQQNNwQJ7Q-2nKPqQAA"
+    ],
+    "rejected": []
+  },
+  "cachedStatsigGates": {
+    "tengu_disable_bypass_permissions_mode": false
+  },
+  "firstStartTime": "2025-08-27T06:29:38.710Z",
+  "userID": "575df189d26963b2d2fbc90f336a498156ab004e4f2218d9c6b7d6144176a282",
+  "projects": {
+    "/home/jme09042": {
+      "allowedTools": [],
+      "history": [
+        {
+          "display": "오목을 웹으로 즐길수 있게 만든 프로그램이야. 근데 API가 백엔드랑 프론트엔드랑 뭐가 잘 안보내지는거 같아. 코드를 분석하고 문제르 ㄹ고쳐줘.",
+          "pastedContents": {}
+        }
+      ],
+      "mcpContextUris": [],
+      "mcpServers": {},
+      "enabledMcpjsonServers": [],
+      "disabledMcpjsonServers": [],
+      "hasTrustDialogAccepted": false,
+      "projectOnboardingSeenCount": 1,
+      "hasClaudeMdExternalIncludesApproved": false,
+      "hasClaudeMdExternalIncludesWarningShown": false
+    }
+  },
+  "oauthAccount": {
+    "accountUuid": "9ea84ded-651b-4c3a-9609-65ecad8333c5",
+    "emailAddress": "lih030316@gmail.com",
+    "organizationUuid": "5677a95b-a814-4d4d-8809-5797ec87d9e4",
+    "organizationRole": "admin",
+    "workspaceRole": null,
+    "organizationName": "LEE’s Individual Org"
+  },
+  "primaryApiKey": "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",
+  "isQualifiedForDataSharing": false,
+  "hasCompletedOnboarding": true,
+  "lastOnboardingVersion": "1.0.93",
+  "hasOpusPlanDefault": false,
+  "subscriptionNoticeCount": 0,
+  "hasAvailableSubscription": false
+}
